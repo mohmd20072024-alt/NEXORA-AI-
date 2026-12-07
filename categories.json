@@ -1,0 +1,17 @@
+[
+{"id":"chatbots","name":"AI Chatbots & Assistants","icon":"◉","description":"Conversational AI, general assistants and intelligent search."},
+{"id":"image","name":"AI Image Generation","icon":"◈","description":"Create, edit and transform visual content."},
+{"id":"video","name":"AI Video Generation","icon":"▶","description":"Generate, extend and edit videos with AI."},
+{"id":"audio","name":"AI Audio & Music","icon":"♫","description":"Voice synthesis, music generation and sound design."},
+{"id":"writing","name":"AI Writing & Content","icon":"✦","description":"Draft, rewrite and optimize written content."},
+{"id":"coding","name":"AI Coding & Development","icon":"⌘","description":"Code generation, completion and developer automation."},
+{"id":"productivity","name":"AI Productivity & Automation","icon":"⚡","description":"Automate workflows and organize knowledge."},
+{"id":"education","name":"AI Education & Learning","icon":"△","description":"Personalized learning and research support."},
+{"id":"design","name":"AI Design & Creativity","icon":"◇","description":"Creative design for brands and digital products."},
+{"id":"business","name":"AI Business & Marketing","icon":"↗","description":"Marketing, sales and business intelligence."},
+{"id":"research","name":"AI Research & Search","icon":"⌕","description":"Discover sources and synthesize information."},
+{"id":"data","name":"AI Data Analysis","icon":"▦","description":"Analyze, visualize and interpret data."},
+{"id":"agents","name":"AI Agents","icon":"◎","description":"Autonomous systems that plan and execute tasks."},
+{"id":"documents","name":"AI Presentations & Documents","icon":"▱","description":"Create presentations and document experiences."},
+{"id":"voice","name":"AI Voice & Speech","icon":"◖","description":"Speech recognition, transcription and voice interfaces."}
+]
